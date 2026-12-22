@@ -2,8 +2,8 @@ class Fenv < Formula
   desc "Flutter SDK version manager for upstream and OpenHarmony releases"
   homepage "https://github.com/gavinliu/fenv"
   url "https://github.com/gavinliu/fenv.git",
-      tag:      "v0.5.0",
-      revision: "f4d3fd52cf6f737571001a91a5d101433709e084"
+      tag:      "v0.6.0",
+      revision: "3198868989a0326757677f7c4119cf196a9531e7"
 
   def install
     libexec.install "bin", "completions", "libexec", "share", "shims"
